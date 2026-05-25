@@ -1,0 +1,412 @@
+player_id,player_name,nationality,dob_year,batting_style,bowling_style,playing_role,ipl_debut_season,last_season_played,is_capped_international,base_price_lakh,highest_auction_price_lakh
+1,MS Dhoni,India,1981,Right-hand bat,Right-arm medium,Wicketkeeper Batter,2008,2025,Yes,200,600
+2,Virat Kohli,India,1988,Right-hand bat,Right-arm medium,Top-order Batter,2008,2025,Yes,200,1500
+3,Rohit Sharma,India,1987,Right-hand bat,Right-arm offbreak,Top-order Batter,2008,2025,Yes,200,1600
+4,Shikhar Dhawan,India,1985,Left-hand bat,Right-arm offbreak,Opening Batter,2008,2024,Yes,200,1250
+5,Gautam Gambhir,India,1981,Left-hand bat,Right-arm legbreak,Opening Batter,2008,2018,Yes,200,1104
+6,Suresh Raina,India,1986,Left-hand bat,Right-arm offbreak,Middle-order Batter,2008,2021,Yes,200,950
+7,Yuvraj Singh,India,1981,Left-hand bat,Left-arm orthodox,All-rounder,2008,2019,Yes,200,1600
+8,Virender Sehwag,India,1978,Right-hand bat,Right-arm offbreak,Opening Batter,2008,2015,Yes,200,820
+9,Sachin Tendulkar,India,1973,Right-hand bat,Right-arm legbreak,Top-order Batter,2008,2013,Yes,200,1125
+10,Rahul Dravid,India,1973,Right-hand bat,Right-arm offbreak,Top-order Batter,2008,2013,Yes,200,500
+11,Sourav Ganguly,India,1972,Left-hand bat,Right-arm medium,Top-order Batter,2008,2012,Yes,200,450
+12,Ajinkya Rahane,India,1988,Right-hand bat,Right-arm medium,Top-order Batter,2008,2025,Yes,150,150
+13,Manish Pandey,India,1989,Right-hand bat,Right-arm medium,Top-order Batter,2008,2025,Yes,75,1700
+14,Dinesh Karthik,India,1985,Right-hand bat,Right-arm offbreak,Wicketkeeper Batter,2008,2024,Yes,200,740
+15,Parthiv Patel,India,1985,Left-hand bat,Right-arm offbreak,Wicketkeeper Batter,2008,2020,Yes,200,400
+16,Wriddhiman Saha,India,1984,Right-hand bat,None,Wicketkeeper Batter,2008,2024,Yes,200,500
+17,Robin Uthappa,India,1985,Right-hand bat,Right-arm medium,Top-order Batter,2008,2022,Yes,200,975
+18,Ambati Rayudu,India,1985,Right-hand bat,Right-arm offbreak,Middle-order Batter,2008,2023,Yes,200,640
+19,Kedar Jadhav,India,1985,Right-hand bat,Right-arm offbreak,All-rounder,2010,2021,Yes,200,780
+20,Shreyas Iyer,India,1994,Right-hand bat,Right-arm legbreak,Top-order Batter,2015,2025,Yes,200,2675
+21,Rishabh Pant,India,1997,Left-hand bat,None,Wicketkeeper Batter,2016,2025,Yes,200,2700
+22,KL Rahul,India,1992,Right-hand bat,None,Wicketkeeper Batter,2013,2025,Yes,200,1400
+23,Sanju Samson,India,1994,Right-hand bat,None,Wicketkeeper Batter,2013,2025,Yes,200,1400
+24,Ishan Kishan,India,1998,Left-hand bat,None,Wicketkeeper Batter,2016,2025,Yes,200,1525
+25,Ruturaj Gaikwad,India,1997,Right-hand bat,Right-arm offbreak,Opening Batter,2020,2025,Yes,200,600
+26,Yashasvi Jaiswal,India,2002,Left-hand bat,Right-arm legbreak,Opening Batter,2020,2025,Yes,200,400
+27,Shubman Gill,India,1999,Right-hand bat,Right-arm offbreak,Opening Batter,2018,2025,Yes,200,800
+28,Prithvi Shaw,India,1999,Right-hand bat,Right-arm offbreak,Opening Batter,2018,2025,Yes,200,750
+29,Devdutt Padikkal,India,2000,Left-hand bat,Right-arm offbreak,Opening Batter,2020,2025,Yes,200,200
+30,Abhishek Sharma,India,2001,Left-hand bat,Left-arm orthodox,All-rounder,2018,2025,Yes,200,1400
+31,Nitish Rana,India,1993,Left-hand bat,Right-arm offbreak,Top-order Batter,2016,2025,Yes,150,420
+32,Suryakumar Yadav,India,1990,Right-hand bat,Right-arm medium,Middle-order Batter,2012,2025,Yes,200,320
+33,Rinku Singh,India,1997,Left-hand bat,Right-arm offbreak,Middle-order Batter,2018,2025,Yes,200,1300
+34,Tilak Varma,India,2002,Left-hand bat,Right-arm offbreak,Middle-order Batter,2022,2025,Yes,200,800
+35,Deepak Hooda,India,1995,Right-hand bat,Right-arm offbreak,All-rounder,2015,2025,Yes,75,170
+36,Venkatesh Iyer,India,1994,Left-hand bat,Right-arm medium,All-rounder,2021,2025,Yes,200,2375
+37,Shivam Dube,India,1993,Left-hand bat,Right-arm medium,All-rounder,2019,2025,Yes,200,400
+38,Hardik Pandya,India,1993,Right-hand bat,Right-arm medium-fast,All-rounder,2015,2025,Yes,200,1500
+39,Krunal Pandya,India,1991,Left-hand bat,Left-arm orthodox,All-rounder,2016,2025,Yes,200,575
+40,Ravindra Jadeja,India,1988,Left-hand bat,Left-arm orthodox,All-rounder,2008,2025,Yes,200,1600
+41,Axar Patel,India,1994,Left-hand bat,Left-arm orthodox,All-rounder,2014,2025,Yes,200,900
+42,Washington Sundar,India,1999,Left-hand bat,Right-arm offbreak,All-rounder,2017,2025,Yes,200,320
+43,Shahbaz Ahmed,India,1994,Left-hand bat,Left-arm orthodox,All-rounder,2020,2025,Yes,100,240
+44,Riyan Parag,India,2001,Right-hand bat,Right-arm legbreak,All-rounder,2019,2025,Yes,200,1400
+45,Nitish Kumar Reddy,India,2003,Right-hand bat,Right-arm medium,All-rounder,2023,2025,No,30,30
+46,Harshal Patel,India,1990,Right-hand bat,Right-arm medium,Bowler,2012,2025,Yes,200,800
+47,Jasprit Bumrah,India,1993,Right-hand bat,Right-arm fast,Bowler,2013,2025,Yes,200,1200
+48,Mohammed Shami,India,1990,Right-hand bat,Right-arm fast,Bowler,2013,2025,Yes,200,1000
+49,Bhuvneshwar Kumar,India,1990,Right-hand bat,Right-arm medium,Bowler,2011,2025,Yes,200,1075
+50,Deepak Chahar,India,1992,Right-hand bat,Right-arm medium,Bowler,2016,2025,Yes,200,925
+51,Arshdeep Singh,India,1999,Left-hand bat,Left-arm medium,Bowler,2019,2025,Yes,200,1800
+52,Avesh Khan,India,1996,Right-hand bat,Right-arm fast,Bowler,2017,2025,Yes,200,975
+53,Tushar Deshpande,India,1995,Left-hand bat,Right-arm medium,Bowler,2020,2025,Yes,100,650
+54,Mukesh Kumar,India,1993,Right-hand bat,Right-arm medium,Bowler,2023,2025,Yes,200,800
+55,Prasidh Krishna,India,1996,Right-hand bat,Right-arm fast,Bowler,2018,2025,Yes,200,950
+56,Khaleel Ahmed,India,1997,Right-hand bat,Left-arm medium,Bowler,2018,2025,Yes,200,480
+57,Akash Deep,India,1996,Right-hand bat,Right-arm medium,Bowler,2022,2025,Yes,100,800
+58,Mohit Sharma,India,1988,Right-hand bat,Right-arm medium,Bowler,2013,2025,Yes,50,220
+59,T Natarajan,India,1991,Left-hand bat,Left-arm medium,Bowler,2017,2025,Yes,200,1075
+60,Umran Malik,India,1999,Right-hand bat,Right-arm fast,Bowler,2021,2025,Yes,75,75
+61,Kuldeep Yadav,India,1994,Left-hand bat,Left-arm wrist-spin,Bowler,2016,2025,Yes,200,1075
+62,Yuzvendra Chahal,India,1990,Right-hand bat,Right-arm legbreak,Bowler,2013,2025,Yes,200,1800
+63,Ravi Bishnoi,India,2000,Right-hand bat,Right-arm legbreak,Bowler,2020,2025,Yes,200,800
+64,Rahul Chahar,India,1999,Right-hand bat,Right-arm legbreak,Bowler,2017,2025,Yes,100,320
+65,Varun Chakravarthy,India,1991,Right-hand bat,Right-arm legbreak,Bowler,2019,2025,Yes,200,840
+66,Mayank Markande,India,1997,Right-hand bat,Right-arm legbreak,Bowler,2018,2025,Yes,30,30
+67,Ravichandran Ashwin,India,1986,Right-hand bat,Right-arm offbreak,All-rounder,2009,2025,Yes,200,975
+68,Harbhajan Singh,India,1980,Right-hand bat,Right-arm offbreak,Bowler,2008,2021,Yes,200,800
+69,Amit Mishra,India,1982,Right-hand bat,Right-arm legbreak,Bowler,2008,2024,Yes,200,500
+70,Piyush Chawla,India,1988,Left-hand bat,Right-arm legbreak,Bowler,2008,2023,Yes,200,425
+71,Pragyan Ojha,India,1986,Left-hand bat,Left-arm orthodox,Bowler,2008,2015,Yes,200,400
+72,Ishant Sharma,India,1988,Right-hand bat,Right-arm fast-medium,Bowler,2008,2025,Yes,75,950
+73,Ashish Nehra,India,1979,Right-hand bat,Left-arm medium,Bowler,2008,2017,Yes,200,550
+74,Zaheer Khan,India,1978,Right-hand bat,Left-arm fast-medium,Bowler,2008,2017,Yes,200,450
+75,RP Singh,India,1985,Right-hand bat,Left-arm medium,Bowler,2008,2013,Yes,200,300
+76,Sreesanth,India,1983,Right-hand bat,Right-arm fast-medium,Bowler,2008,2013,Yes,200,250
+77, Munaf Patel,India,1983,Right-hand bat,Right-arm medium,Bowler,2008,2013,Yes,200,275
+78,Vinay Kumar,India,1984,Right-hand bat,Right-arm medium,Bowler,2008,2018,Yes,200,350
+79,Jaydev Unadkat,India,1991,Right-hand bat,Left-arm medium,Bowler,2010,2025,Yes,100,840
+80,Dhawal Kulkarni,India,1988,Right-hand bat,Right-arm medium,Bowler,2008,2021,Yes,200,310
+81,Siddarth Kaul,India,1990,Right-hand bat,Right-arm medium,Bowler,2013,2022,Yes,200,380
+82,Shardul Thakur,India,1991,Right-hand bat,Right-arm medium,Bowler,2015,2025,Yes,200,1075
+83,Navdeep Saini,India,1992,Right-hand bat,Right-arm fast,Bowler,2019,2025,Yes,200,300
+84,Kamlesh Nagarkoti,India,1999,Right-hand bat,Right-arm fast,Bowler,2018,2025,No,30,30
+85,Shivam Mavi,India,1998,Right-hand bat,Right-arm fast,Bowler,2018,2025,No,30,30
+86,Kartik Tyagi,India,2000,Right-hand bat,Right-arm fast,Bowler,2020,2025,No,30,30
+87,Vaibhav Arora,India,1997,Right-hand bat,Right-arm medium,Bowler,2021,2025,No,30,180
+88,Rasikh Salam,India,2000,Right-hand bat,Right-arm medium,Bowler,2019,2025,No,30,600
+89,Yash Thakur,India,1998,Right-hand bat,Right-arm medium,Bowler,2022,2025,No,30,160
+90,Vijaykumar Vyshak,India,1997,Right-hand bat,Right-arm medium,Bowler,2023,2025,No,30,180
+91,Suyash Sharma,India,2003,Right-hand bat,Right-arm legbreak,Bowler,2023,2025,No,30,260
+92,Kumar Kartikeya,India,1997,Right-hand bat,Left-arm orthodox,Bowler,2022,2025,No,30,30
+93,Manav Suthar,India,2001,Left-hand bat,Left-arm orthodox,Bowler,2024,2025,No,30,30
+94,Anuj Rawat,India,1999,Left-hand bat,None,Wicketkeeper Batter,2019,2025,No,30,30
+95,Jitesh Sharma,India,1993,Right-hand bat,None,Wicketkeeper Batter,2016,2025,No,100,1100
+96,Vishnu Vinod,India,1993,Right-hand bat,None,Wicketkeeper Batter,2017,2025,No,30,95
+97,Kumar Kushagra,India,2004,Right-hand bat,None,Wicketkeeper Batter,2024,2025,No,30,65
+98,Robin Minz,India,2002,Left-hand bat,None,Wicketkeeper Batter,2024,2025,No,30,65
+99,Luvnith Sisodia,India,2000,Left-hand bat,None,Wicketkeeper Batter,2022,2025,No,30,30
+100,Aryan Juyal,India,2001,Right-hand bat,None,Wicketkeeper Batter,2022,2025,No,30,30
+101,Cheteshwar Pujara,India,1988,Right-hand bat,Right-arm legbreak,Top-order Batter,2008,2024,Yes,200,500
+102,Murali Vijay,India,1984,Right-hand bat,Right-arm offbreak,Opening Batter,2009,2023,Yes,200,300
+103,Mayank Agarwal,India,1991,Right-hand bat,Right-arm offbreak,Opening Batter,2011,2025,Yes,200,1200
+104,Hanuma Vihari,India,1993,Right-hand bat,Right-arm offbreak,Top-order Batter,2013,2023,Yes,200,200
+105,Karun Nair,India,1991,Right-hand bat,Right-arm offbreak,Top-order Batter,2012,2025,Yes,200,560
+106,Sarfaraz Khan,India,1997,Right-hand bat,Right-arm legbreak,Middle-order Batter,2015,2025,Yes,200,200
+107,Priyam Garg,India,2000,Right-hand bat,Right-arm medium,Top-order Batter,2020,2023,No,30,30
+108,Abhinav Mukund,India,1990,Left-hand bat,Right-arm legbreak,Opening Batter,2008,2017,Yes,200,200
+109,Unmukt Chand,India,1993,Right-hand bat,Right-arm offbreak,Top-order Batter,2011,2015,Yes,200,250
+110,Baba Aparajith,India,1994,Right-hand bat,Right-arm offbreak,All-rounder,2013,2022,No,30,30
+111,Ankeet Bawane,India,1992,Right-hand bat,Right-arm offbreak,Top-order Batter,2017,2019,No,30,30
+112,Manoj Tiwary,India,1985,Right-hand bat,Right-arm legbreak,Middle-order Batter,2008,2022,Yes,200,480
+113,Saurabh Tiwary,India,1989,Left-hand bat,None,Middle-order Batter,2008,2021,Yes,200,800
+114,Irfan Pathan,India,1984,Left-hand bat,Left-arm medium,All-rounder,2008,2017,Yes,200,650
+115,Yusuf Pathan,India,1982,Right-hand bat,Right-arm offbreak,All-rounder,2008,2021,Yes,200,1075
+116,Stuart Binny,India,1984,Right-hand bat,Right-arm medium,All-rounder,2010,2021,Yes,200,200
+117,Rajat Patidar,India,1993,Right-hand bat,Right-arm offbreak,Top-order Batter,2021,2025,No,30,30
+118,Sai Sudharsan,India,2001,Left-hand bat,Right-arm legbreak,Top-order Batter,2022,2025,No,30,30
+119,Shaik Rasheed,India,2004,Right-hand bat,Right-arm legbreak,Top-order Batter,2024,2025,No,30,30
+120,Musheer Khan,India,2005,Left-hand bat,Right-arm legbreak,All-rounder,2025,2025,No,30,30
+121,Priyansh Arya,India,2001,Left-hand bat,Right-arm offbreak,All-rounder,2025,2025,No,30,380
+122,Aniket Verma,India,2001,Right-hand bat,Right-arm medium,Batter,2025,2025,No,30,30
+123,Pyla Avinash,India,2001,Right-hand bat,Right-arm medium,Batter,2025,2025,No,30,30
+124,Harnoor Singh,India,2002,Left-hand bat,Right-arm medium,Batter,2025,2025,No,30,30
+125,Bevon Jacobs,New Zealand,2000,Right-hand bat,Right-arm medium,Batter,2025,2025,No,30,30
+126,David Warner,Australia,1986,Left-hand bat,Right-arm legbreak,Opening Batter,2009,2024,Yes,200,1200
+127,Aaron Finch,Australia,1986,Right-hand bat,Left-arm orthodox,Opening Batter,2010,2022,Yes,200,620
+128,Steve Smith,Australia,1989,Right-hand bat,Right-arm legbreak,Top-order Batter,2012,2025,Yes,200,1250
+129,Glenn Maxwell,Australia,1988,Right-hand bat,Right-arm offbreak,All-rounder,2012,2025,Yes,200,630
+130,Marcus Stoinis,Australia,1989,Right-hand bat,Right-arm medium,All-rounder,2015,2025,Yes,200,1100
+131,Mitchell Marsh,Australia,1991,Right-hand bat,Right-arm medium,All-rounder,2011,2025,Yes,200,340
+132,Shane Watson,Australia,1981,Right-hand bat,Right-arm fast-medium,All-rounder,2008,2020,Yes,200,950
+133,James Faulkner,Australia,1990,Right-hand bat,Left-arm fast-medium,All-rounder,2011,2021,Yes,200,550
+134,Moises Henriques,Australia,1987,Right-hand bat,Right-arm fast-medium,All-rounder,2009,2021,Yes,200,200
+135,Daniel Christian,Australia,1983,Right-hand bat,Right-arm fast-medium,All-rounder,2010,2022,Yes,200,200
+136,Pat Cummins,Australia,1993,Right-hand bat,Right-arm fast,Bowler,2014,2025,Yes,200,1550
+137,Mitchell Starc,Australia,1990,Left-hand bat,Left-arm fast,Bowler,2014,2025,Yes,200,2475
+138,Josh Hazlewood,Australia,1991,Left-hand bat,Right-arm fast-medium,Bowler,2014,2025,Yes,200,1250
+139,Nathan Coulter-Nile,Australia,1987,Right-hand bat,Right-arm fast,Bowler,2013,2021,Yes,200,800
+140,Kane Richardson,Australia,1991,Right-hand bat,Right-arm fast-medium,Bowler,2011,2022,Yes,200,400
+141,Andrew Tye,Australia,1986,Right-hand bat,Right-arm medium,Bowler,2015,2022,Yes,200,720
+142,Adam Zampa,Australia,1992,Right-hand bat,Right-arm legbreak,Bowler,2016,2025,Yes,200,240
+143,Ashton Agar,Australia,1993,Left-hand bat,Left-arm orthodox,All-rounder,2011,2021,Yes,200,200
+144,Travis Head,Australia,1993,Left-hand bat,Right-arm offbreak,Top-order Batter,2016,2025,Yes,200,1400
+145,Jake Fraser-McGurk,Australia,2002,Right-hand bat,Right-arm offbreak,Opening Batter,2024,2025,Yes,200,900
+146,Tim David,Australia,1996,Right-hand bat,Right-arm offbreak,All-rounder,2021,2025,Yes,200,300
+147,Spencer Johnson,Australia,1995,Left-hand bat,Left-arm fast,Bowler,2023,2025,Yes,200,280
+148,Xavier Bartlett,Australia,1998,Right-hand bat,Right-arm fast,Bowler,2025,2025,Yes,75,80
+149,Nathan Ellis,Australia,1994,Right-hand bat,Right-arm fast-medium,Bowler,2021,2025,Yes,100,200
+150,Josh Inglis,Australia,1995,Right-hand bat,None,Wicketkeeper Batter,2021,2025,Yes,200,260
+151,Matthew Wade,Australia,1987,Left-hand bat,None,Wicketkeeper Batter,2011,2022,Yes,200,240
+152,Ben McDermott,Australia,1994,Right-hand bat,Right-arm medium,Wicketkeeper Batter,2016,2022,Yes,200,200
+153,Riley Meredith,Australia,1996,Right-hand bat,Right-arm fast,Bowler,2021,2023,Yes,200,800
+154,Jhye Richardson,Australia,1996,Right-hand bat,Right-arm fast,Bowler,2020,2024,Yes,200,1400
+155,Jason Behrendorff,Australia,1990,Left-hand bat,Left-arm fast-medium,Bowler,2019,2024,Yes,200,150
+156,Brydon Carse,Australia,1995,Right-hand bat,Right-arm fast,Bowler,2025,2025,Yes,100,100
+157,Aaron Hardie,Australia,1998,Right-hand bat,Right-arm fast-medium,All-rounder,2025,2025,Yes,125,125
+158,Jos Buttler,England,1990,Right-hand bat,None,Wicketkeeper Batter,2016,2025,Yes,200,1575
+159,Jonny Bairstow,England,1989,Right-hand bat,Right-arm medium,Wicketkeeper Batter,2019,2024,Yes,200,1100
+160,Eoin Morgan,England,1986,Left-hand bat,Right-arm medium,Middle-order Batter,2010,2021,Yes,200,700
+161,Kevin Pietersen,England,1980,Right-hand bat,Right-arm offbreak,Top-order Batter,2009,2016,Yes,200,755
+162,Ben Stokes,England,1991,Left-hand bat,Right-arm fast-medium,All-rounder,2017,2024,Yes,200,1450
+163,Sam Curran,England,1998,Left-hand bat,Left-arm medium,All-rounder,2019,2025,Yes,200,1850
+164,Chris Woakes,England,1989,Right-hand bat,Right-arm fast-medium,All-rounder,2010,2024,Yes,200,420
+165,Moeen Ali,England,1987,Left-hand bat,Right-arm offbreak,All-rounder,2018,2025,Yes,200,800
+166,Liam Livingstone,England,1993,Right-hand bat,Right-arm legbreak,All-rounder,2019,2025,Yes,200,875
+167,Harry Brook,England,1999,Right-hand bat,Right-arm medium,Top-order Batter,2023,2025,Yes,200,625
+168,Will Jacks,England,1998,Right-hand bat,Right-arm offbreak,All-rounder,2023,2025,Yes,200,525
+169,Phil Salt,England,1996,Right-hand bat,None,Wicketkeeper Batter,2023,2025,Yes,200,1150
+170,Jason Roy,England,1990,Right-hand bat,None,Opening Batter,2017,2023,Yes,200,280
+171,Alex Hales,England,1989,Right-hand bat,Right-arm medium,Opening Batter,2015,2019,Yes,200,1000
+172,Dawid Malan,England,1987,Left-hand bat,Right-arm legbreak,Top-order Batter,2017,2023,Yes,200,150
+173,Joe Root,England,1990,Right-hand bat,Right-arm offbreak,Top-order Batter,2023,2025,Yes,200,100
+174,Jacob Bethell,England,2003,Left-hand bat,Left-arm orthodox,All-rounder,2025,2025,Yes,125,260
+175,Jamie Overton,England,1994,Right-hand bat,Right-arm fast,All-rounder,2025,2025,Yes,150,150
+176,Jofra Archer,England,1995,Right-hand bat,Right-arm fast,Bowler,2018,2025,Yes,200,1250
+177,Mark Wood,England,1990,Right-hand bat,Right-arm fast,Bowler,2018,2024,Yes,200,200
+178,Reece Topley,England,1994,Right-hand bat,Left-arm fast-medium,Bowler,2020,2025,Yes,75,75
+179,Tymal Mills,England,1992,Right-hand bat,Left-arm fast,Bowler,2017,2024,Yes,200,1200
+180,Adil Rashid,England,1988,Right-hand bat,Right-arm legbreak,Bowler,2017,2023,Yes,200,200
+181,AB de Villiers,South Africa,1984,Right-hand bat,Right-arm medium,Wicketkeeper Batter,2008,2021,Yes,200,1100
+182,Faf du Plessis,South Africa,1984,Right-hand bat,Right-arm legbreak,Top-order Batter,2012,2025,Yes,200,200
+183,Quinton de Kock,South Africa,1992,Left-hand bat,None,Wicketkeeper Batter,2013,2025,Yes,200,360
+184,David Miller,South Africa,1989,Left-hand bat,Right-arm offbreak,Middle-order Batter,2011,2025,Yes,150,750
+185,Rassie van der Dussen,South Africa,1988,Right-hand bat,Right-arm legbreak,Top-order Batter,2019,2024,Yes,200,100
+186,Aiden Markram,South Africa,1994,Right-hand bat,Right-arm offbreak,Top-order Batter,2021,2025,Yes,200,200
+187,Reeza Hendricks,South Africa,1989,Right-hand bat,Right-arm offbreak,Opening Batter,2014,2024,Yes,200,200
+188,Tristan Stubbs,South Africa,2000,Right-hand bat,Right-arm offbreak,Wicketkeeper Batter,2022,2025,Yes,200,50
+189,Heinrich Klaasen,South Africa,1991,Right-hand bat,None,Wicketkeeper Batter,2018,2025,Yes,200,520
+190,Ryan Rickelton,South Africa,1996,Left-hand bat,None,Wicketkeeper Batter,2025,2025,Yes,100,100
+191,Donovan Ferreira,South Africa,1998,Right-hand bat,Right-arm offbreak,Wicketkeeper Batter,2023,2025,Yes,75,75
+192,Kagiso Rabada,South Africa,1995,Left-hand bat,Right-arm fast,Bowler,2017,2025,Yes,200,1075
+193,Anrich Nortje,South Africa,1993,Right-hand bat,Right-arm fast,Bowler,2019,2025,Yes,200,650
+194,Lungi Ngidi,South Africa,1996,Right-hand bat,Right-arm fast,Bowler,2018,2025,Yes,30,100
+195,Gerald Coetzee,South Africa,2000,Right-hand bat,Right-arm fast,Bowler,2023,2025,Yes,125,240
+196,Lizaad Williams,South Africa,1993,Left-hand bat,Left-arm medium,Bowler,2021,2025,Yes,75,75
+197,Marco Jansen,South Africa,2000,Right-hand bat,Left-arm fast,All-rounder,2022,2025,Yes,125,700
+198,Chris Morris,South Africa,1987,Right-hand bat,Right-arm fast-medium,All-rounder,2013,2021,Yes,200,1625
+199,Dwaine Pretorius,South Africa,1989,Right-hand bat,Right-arm medium,All-rounder,2016,2023,Yes,200,200
+200,Wayne Parnell,South Africa,1989,Left-hand bat,Left-arm medium,All-rounder,2011,2023,Yes,200,200
+201,Kane Williamson,New Zealand,1990,Right-hand bat,Right-arm offbreak,Top-order Batter,2011,2024,Yes,200,300
+202,Martin Guptill,New Zealand,1986,Right-hand bat,Right-arm offbreak,Opening Batter,2012,2022,Yes,200,260
+203,Ross Taylor,New Zealand,1984,Right-hand bat,Right-arm offbreak,Middle-order Batter,2008,2021,Yes,200,500
+204,Brendon McCullum,New Zealand,1981,Right-hand bat,Right-arm medium,Wicketkeeper Batter,2008,2018,Yes,200,525
+205,Devon Conway,New Zealand,1991,Left-hand bat,Right-arm medium,Opening Batter,2022,2025,Yes,200,625
+206,Rachin Ravindra,New Zealand,1999,Left-hand bat,Left-arm orthodox,All-rounder,2024,2025,Yes,150,400
+207,Glenn Phillips,New Zealand,1996,Right-hand bat,Right-arm offbreak,Wicketkeeper Batter,2021,2025,Yes,200,200
+208,Tom Latham,New Zealand,1992,Left-hand bat,None,Wicketkeeper Batter,2015,2019,Yes,200,200
+209,Tim Seifert,New Zealand,1994,Right-hand bat,None,Wicketkeeper Batter,2019,2023,Yes,200,200
+210,Trent Boult,New Zealand,1989,Right-hand bat,Left-arm fast,Bowler,2015,2025,Yes,200,1250
+211,Tim Southee,New Zealand,1988,Right-hand bat,Right-arm fast-medium,Bowler,2008,2023,Yes,200,260
+212,Lockie Ferguson,New Zealand,1991,Right-hand bat,Right-arm fast,Bowler,2017,2025,Yes,200,200
+213,Mitchell Santner,New Zealand,1992,Left-hand bat,Left-arm orthodox,All-rounder,2016,2025,Yes,200,500
+214,Ish Sodhi,New Zealand,1992,Right-hand bat,Right-arm legbreak,Bowler,2016,2022,Yes,200,200
+215,Adam Milne,New Zealand,1992,Right-hand bat,Right-arm fast,Bowler,2012,2024,Yes,200,240
+216,Kyle Jamieson,New Zealand,1995,Right-hand bat,Right-arm fast-medium,Bowler,2021,2024,Yes,200,1500
+217,Daryl Mitchell,New Zealand,1991,Right-hand bat,Right-arm medium,All-rounder,2022,2025,Yes,200,1400
+218,James Neesham,New Zealand,1990,Left-hand bat,Right-arm medium,All-rounder,2014,2023,Yes,200,500
+219,Colin de Grandhomme,New Zealand,1986,Right-hand bat,Right-arm fast-medium,All-rounder,2017,2022,Yes,200,200
+220,Colin Munro,New Zealand,1987,Left-hand bat,Right-arm medium,Opening Batter,2016,2020,Yes,200,200
+221,Chris Gayle,West Indies,1979,Left-hand bat,Right-arm offbreak,Opening Batter,2008,2021,Yes,200,1075
+222,Kieron Pollard,West Indies,1987,Right-hand bat,Right-arm medium,All-rounder,2010,2022,Yes,200,750
+223,Dwayne Bravo,West Indies,1983,Right-hand bat,Right-arm medium,All-rounder,2008,2022,Yes,200,640
+224,Andre Russell,West Indies,1988,Right-hand bat,Right-arm fast,All-rounder,2012,2025,Yes,200,900
+225,Sunil Narine,West Indies,1988,Left-hand bat,Right-arm offbreak,All-rounder,2012,2025,Yes,200,950
+226,Nicholas Pooran,West Indies,1995,Left-hand bat,Right-arm offbreak,Wicketkeeper Batter,2019,2025,Yes,200,1600
+227,Shimron Hetmyer,West Indies,1996,Left-hand bat,None,Middle-order Batter,2019,2025,Yes,200,850
+228,Evin Lewis,West Indies,1991,Left-hand bat,None,Opening Batter,2017,2023,Yes,200,200
+229,Lendl Simmons,West Indies,1985,Right-hand bat,Right-arm medium,Opening Batter,2014,2021,Yes,200,200
+230,Sherfane Rutherford,West Indies,1998,Left-hand bat,Right-arm fast-medium,Middle-order Batter,2019,2025,Yes,150,260
+231,Rovman Powell,West Indies,1993,Right-hand bat,Right-arm fast-medium,Middle-order Batter,2017,2025,Yes,150,150
+232,Romario Shepherd,West Indies,1994,Right-hand bat,Right-arm fast-medium,All-rounder,2022,2025,Yes,150,150
+233,Jason Holder,West Indies,1991,Right-hand bat,Right-arm fast-medium,All-rounder,2013,2025,Yes,200,875
+234,Obed McCoy,West Indies,1997,Left-hand bat,Left-arm fast-medium,Bowler,2022,2024,Yes,200,200
+235,Alzarri Joseph,West Indies,1996,Right-hand bat,Right-arm fast,Bowler,2019,2025,Yes,200,200
+236,Oshane Thomas,West Indies,1997,Right-hand bat,Right-arm fast,Bowler,2019,2022,Yes,200,200
+237,Sheldon Cottrell,West Indies,1989,Right-hand bat,Left-arm fast-medium,Bowler,2019,2021,Yes,200,850
+238,Fabian Allen,West Indies,1995,Right-hand bat,Left-arm orthodox,All-rounder,2019,2024,Yes,200,200
+239,Keemo Paul,West Indies,1998,Right-hand bat,Right-arm medium,All-rounder,2018,2022,Yes,200,200
+240,Shamar Joseph,West Indies,1999,Right-hand bat,Right-arm fast,Bowler,2024,2025,Yes,75,75
+241,Kumar Sangakkara,Sri Lanka,1977,Left-hand bat,Right-arm offbreak,Wicketkeeper Batter,2008,2013,Yes,200,700
+242,Mahela Jayawardene,Sri Lanka,1977,Right-hand bat,Right-arm medium,Top-order Batter,2008,2018,Yes,200,475
+243,Tillakaratne Dilshan,Sri Lanka,1976,Right-hand bat,Right-arm offbreak,Opening Batter,2008,2015,Yes,200,400
+244,Angelo Mathews,Sri Lanka,1987,Right-hand bat,Right-arm medium,All-rounder,2009,2024,Yes,200,200
+245,Dasun Shanaka,Sri Lanka,1991,Right-hand bat,Right-arm medium,All-rounder,2017,2024,Yes,200,200
+246,Wanindu Hasaranga,Sri Lanka,1997,Right-hand bat,Right-arm legbreak,All-rounder,2021,2025,Yes,200,525
+247,Maheesh Theekshana,Sri Lanka,2000,Right-hand bat,Right-arm offbreak,Bowler,2022,2025,Yes,200,440
+248,Matheesha Pathirana,Sri Lanka,2002,Right-hand bat,Right-arm fast,Bowler,2022,2025,Yes,200,200
+249,Dushmantha Chameera,Sri Lanka,1992,Right-hand bat,Right-arm fast,Bowler,2018,2025,Yes,75,75
+250,Lahiru Kumara,Sri Lanka,1995,Right-hand bat,Right-arm fast,Bowler,2020,2024,Yes,200,200
+251,Nuwan Thushara,Sri Lanka,1994,Right-hand bat,Right-arm fast,Bowler,2024,2025,Yes,75,160
+252,Eshan Malinga,Sri Lanka,2003,Left-hand bat,Left-arm fast,Bowler,2025,2025,No,30,120
+253,Kusal Perera,Sri Lanka,1990,Left-hand bat,None,Wicketkeeper Batter,2013,2022,Yes,200,200
+254,Kusal Mendis,Sri Lanka,1995,Right-hand bat,Right-arm legbreak,Wicketkeeper Batter,2020,2023,Yes,200,200
+255,Pathum Nissanka,Sri Lanka,1998,Right-hand bat,None,Opening Batter,2022,2024,Yes,200,200
+256,Charith Asalanka,Sri Lanka,1997,Left-hand bat,Right-arm offbreak,Middle-order Batter,2022,2024,Yes,200,200
+257,Chamika Karunaratne,Sri Lanka,1996,Right-hand bat,Right-arm fast-medium,All-rounder,2022,2024,Yes,200,200
+258,Kamindu Mendis,Sri Lanka,1998,Left-hand bat,Right-arm offbreak,All-rounder,2025,2025,Yes,75,75
+259,Rashid Khan,Afghanistan,1998,Right-hand bat,Right-arm legbreak,All-rounder,2017,2025,Yes,200,1500
+260,Mohammad Nabi,Afghanistan,1985,Right-hand bat,Right-arm offbreak,All-rounder,2013,2024,Yes,200,200
+261,Mujeeb Ur Rahman,Afghanistan,2001,Right-hand bat,Right-arm offbreak,Bowler,2018,2024,Yes,200,400
+262,Noor Ahmad,Afghanistan,2005,Left-hand bat,Left-arm wrist-spin,Bowler,2023,2025,Yes,200,1000
+263,Fazalhaq Farooqi,Afghanistan,2000,Right-hand bat,Left-arm fast,Bowler,2022,2025,Yes,200,200
+264,Naveen-ul-Haq,Afghanistan,1999,Right-hand bat,Right-arm medium,Bowler,2020,2024,Yes,200,200
+265,Qais Ahmad,Afghanistan,2000,Right-hand bat,Right-arm legbreak,Bowler,2020,2022,Yes,200,200
+266,Ibrahim Zadran,Afghanistan,2001,Right-hand bat,Right-arm medium,Opening Batter,2023,2024,Yes,200,200
+267,Rahmanullah Gurbaz,Afghanistan,2001,Right-hand bat,None,Wicketkeeper Batter,2022,2025,Yes,200,200
+268,Azmatullah Omarzai,Afghanistan,2000,Right-hand bat,Right-arm fast-medium,All-rounder,2023,2025,Yes,150,240
+269,Karim Janat,Afghanistan,1998,Right-hand bat,Right-arm fast-medium,All-rounder,2025,2025,Yes,30,75
+270,Allah Ghazanfar,Afghanistan,2006,Right-hand bat,Right-arm offbreak,Bowler,2024,2025,Yes,75,480
+271,Shakib Al Hasan,Bangladesh,1987,Left-hand bat,Left-arm orthodox,All-rounder,2011,2024,Yes,200,420
+272,Mustafizur Rahman,Bangladesh,1995,Left-hand bat,Left-arm fast,Bowler,2016,2025,Yes,200,300
+273,Mushfiqur Rahim,Bangladesh,1987,Right-hand bat,None,Wicketkeeper Batter,2008,2012,Yes,200,200
+274,Tamim Iqbal,Bangladesh,1989,Left-hand bat,None,Opening Batter,2012,2020,Yes,200,200
+275,Mahmudullah,Bangladesh,1986,Right-hand bat,Right-arm offbreak,All-rounder,2012,2022,Yes,200,200
+276,Litton Das,Bangladesh,1994,Right-hand bat,None,Wicketkeeper Batter,2022,2024,Yes,200,200
+277,Taskin Ahmed,Bangladesh,1995,Left-hand bat,Right-arm fast,Bowler,2022,2024,Yes,200,200
+278,Mehidy Hasan,Bangladesh,1997,Right-hand bat,Right-arm offbreak,All-rounder,2023,2024,Yes,200,200
+279,Shoaib Akhtar,Pakistan,1975,Right-hand bat,Right-arm fast,Bowler,2008,2008,Yes,200,250
+280,Shahid Afridi,Pakistan,1980,Right-hand bat,Right-arm legbreak,All-rounder,2008,2008,Yes,200,225
+281,Sohail Tanvir,Pakistan,1984,Left-hand bat,Left-arm medium,Bowler,2008,2008,Yes,200,200
+282,Umar Gul,Pakistan,1984,Right-hand bat,Right-arm fast-medium,Bowler,2008,2008,Yes,200,200
+283,Kamran Akmal,Pakistan,1982,Right-hand bat,None,Wicketkeeper Batter,2008,2008,Yes,200,200
+284,Misbah-ul-Haq,Pakistan,1974,Right-hand bat,Right-arm legbreak,Middle-order Batter,2008,2008,Yes,200,200
+285,Younis Khan,Pakistan,1977,Right-hand bat,Right-arm legbreak,Top-order Batter,2008,2008,Yes,200,200
+286,Mohammad Hafeez,Pakistan,1980,Right-hand bat,Right-arm offbreak,All-rounder,2008,2008,Yes,200,200
+287,Salman Butt,Pakistan,1984,Left-hand bat,None,Opening Batter,2008,2008,Yes,200,200
+288,Imran Nazir,Pakistan,1982,Right-hand bat,Right-arm legbreak,Opening Batter,2008,2008,Yes,200,200
+289,Brendan Taylor,Zimbabwe,1986,Right-hand bat,Right-arm offbreak,Wicketkeeper Batter,2011,2014,Yes,200,200
+290,Sean Williams,Zimbabwe,1986,Left-hand bat,Left-arm orthodox,All-rounder,2012,2013,Yes,200,200
+291,Paul Stirling,Ireland,1990,Right-hand bat,Right-arm offbreak,Opening Batter,2018,2023,Yes,200,200
+292,Josh Little,Ireland,1999,Left-hand bat,Left-arm fast,Bowler,2023,2024,Yes,200,200
+293,George Munsey,Scotland,1993,Left-hand bat,Right-arm medium,Opening Batter,2021,2022,Yes,200,200
+294,Sandeep Lamichhane,Nepal,2000,Right-hand bat,Right-arm legbreak,Bowler,2018,2023,Yes,200,200
+295,Ryan ten Doeschate,Netherlands,1980,Right-hand bat,Right-arm medium,All-rounder,2011,2015,Yes,200,200
+296,Abhishek Porel,India,2002,Left-hand bat,None,Wicketkeeper Batter,2023,2025,No,30,30
+297,Shashank Singh,India,1991,Right-hand bat,Right-arm medium,Middle-order Batter,2019,2025,No,30,30
+298,Ashutosh Sharma,India,1998,Right-hand bat,Right-arm medium,Middle-order Batter,2024,2025,No,30,30
+299,Harpreet Brar,India,1995,Left-hand bat,Left-arm orthodox,All-rounder,2019,2025,No,30,30
+300,Atharva Taide,India,2000,Left-hand bat,Left-arm orthodox,All-rounder,2023,2025,No,30,30
+301,Tanush Kotian,India,1998,Right-hand bat,Right-arm offbreak,All-rounder,2025,2025,No,30,30
+302,Vignesh Puthur,India,2001,Left-hand bat,Left-arm orthodox,All-rounder,2025,2025,No,30,30
+303,Madhav Tiwari,India,2002,Right-hand bat,Right-arm medium,All-rounder,2025,2025,No,30,40
+304,Tripurana Vijay,India,2001,Right-hand bat,Right-arm offbreak,All-rounder,2025,2025,No,30,30
+305,Ramakrishna Ghosh,India,1998,Right-hand bat,Right-arm medium,All-rounder,2025,2025,No,30,30
+306,Sachin Baby,India,1988,Left-hand bat,Right-arm offbreak,Batter,2013,2025,No,30,30
+307,Digvesh Singh,India,1999,Right-hand bat,Right-arm legbreak,Bowler,2024,2025,No,30,30
+308,Manimaran Siddharth,India,1998,Left-hand bat,Left-arm orthodox,Bowler,2020,2025,No,30,75
+309,Anshul Kamboj,India,2000,Right-hand bat,Right-arm medium,Bowler,2024,2025,No,30,30
+310,Himanshu Sharma,India,1998,Right-hand bat,Right-arm legbreak,Bowler,2023,2025,No,30,30
+311,Akash Singh,India,2002,Left-hand bat,Left-arm medium,Bowler,2020,2025,No,30,30
+312,Simarjeet Singh,India,1998,Right-hand bat,Right-arm medium,Bowler,2022,2025,No,30,150
+313,Chetan Sakariya,India,1998,Left-hand bat,Left-arm medium,Bowler,2021,2025,No,30,120
+314,Yudhvir Singh,India,1997,Right-hand bat,Right-arm fast,Bowler,2023,2025,No,30,30
+315,Kulwant Khejroliya,India,1992,Left-hand bat,Left-arm medium,Bowler,2018,2025,No,30,30
+316,Prince Yadav,India,2000,Right-hand bat,Right-arm medium,All-rounder,2025,2025,No,30,30
+317,Raj Angad Bawa,India,2002,Left-hand bat,Right-arm medium,All-rounder,2022,2025,No,30,30
+318,Manvanth Kumar,India,2001,Right-hand bat,Right-arm medium,All-rounder,2025,2025,No,30,30
+319,Suryansh Shedge,India,2001,Right-hand bat,Right-arm medium,All-rounder,2025,2025,No,30,30
+320,Krishnan Shrijith,India,2000,Left-hand bat,None,Wicketkeeper Batter,2025,2025,No,30,30
+321,Mohit Rathee,India,1999,Right-hand bat,Right-arm offbreak,Bowler,2023,2025,No,30,30
+322,Abhinandan Singh,India,2000,Right-hand bat,Right-arm medium,Bowler,2025,2025,No,30,30
+323,Yuvraj Chaudhary,India,2000,Left-hand bat,Left-arm orthodox,All-rounder,2025,2025,No,30,30
+324,Ashok Sharma,India,2001,Right-hand bat,Right-arm fast,Bowler,2025,2025,No,30,30
+325,Vaibhav Sooryavanshi,India,2009,Right-hand bat,Right-arm legbreak,Batter,2025,2025,No,30,110
+326,Manoj Bhandage,India,1997,Left-hand bat,Left-arm medium,All-rounder,2023,2025,No,30,30
+327,Praveen Dubey,India,1993,Right-hand bat,Right-arm legbreak,All-rounder,2020,2025,No,30,30
+328,Ajay Mandal,India,1996,Left-hand bat,Left-arm orthodox,All-rounder,2023,2025,No,30,30
+329,Vipraj Nigam,India,2004,Right-hand bat,Right-arm legbreak,All-rounder,2025,2025,No,30,50
+330,Shreyas Gopal,India,1993,Right-hand bat,Right-arm legbreak,Bowler,2014,2025,No,30,30
+331,Karn Sharma,India,1987,Left-hand bat,Right-arm legbreak,Bowler,2009,2025,Yes,50,50
+332,Suyash Sharma,India,2003,Right-hand bat,Right-arm legbreak,Bowler,2023,2025,No,30,260
+333,Kuldeep Sen,India,1996,Right-hand bat,Right-arm fast,Bowler,2022,2025,No,75,80
+334,Simarjeet Singh,India,1998,Right-hand bat,Right-arm medium,Bowler,2022,2025,No,30,150
+335,Vaibhav Arora,India,1997,Right-hand bat,Right-arm medium,Bowler,2021,2025,No,30,180
+336,Rasikh Salam,India,2000,Right-hand bat,Right-arm medium,Bowler,2019,2025,No,30,600
+337,Yash Thakur,India,1998,Right-hand bat,Right-arm medium,Bowler,2022,2025,No,30,160
+338,Vijaykumar Vyshak,India,1997,Right-hand bat,Right-arm medium,Bowler,2023,2025,No,30,180
+339,Suyash Sharma,India,2003,Right-hand bat,Right-arm legbreak,Bowler,2023,2025,No,30,260
+340,Kumar Kartikeya,India,1997,Right-hand bat,Left-arm orthodox,Bowler,2022,2025,No,30,30
+341,Manav Suthar,India,2001,Left-hand bat,Left-arm orthodox,Bowler,2024,2025,No,30,30
+342,Anuj Rawat,India,1999,Left-hand bat,None,Wicketkeeper Batter,2019,2025,No,30,30
+343,Jitesh Sharma,India,1993,Right-hand bat,None,Wicketkeeper Batter,2016,2025,No,100,1100
+344,Vishnu Vinod,India,1993,Right-hand bat,None,Wicketkeeper Batter,2017,2025,No,30,95
+345,Kumar Kushagra,India,2004,Right-hand bat,None,Wicketkeeper Batter,2024,2025,No,30,65
+346,Robin Minz,India,2002,Left-hand bat,None,Wicketkeeper Batter,2024,2025,No,30,65
+347,Luvnith Sisodia,India,2000,Left-hand bat,None,Wicketkeeper Batter,2022,2025,No,30,30
+348,Aryan Juyal,India,2001,Right-hand bat,None,Wicketkeeper Batter,2022,2025,No,30,30
+349,Graham Napier,England,1980,Right-hand bat,Right-arm medium,All-rounder,2008,2010,Yes,200,200
+350,Tyron Henderson,South Africa,1974,Right-hand bat,Right-arm medium,All-rounder,2009,2009,Yes,200,200
+351,Jesse Ryder,New Zealand,1984,Left-hand bat,Right-arm medium,All-rounder,2009,2012,Yes,200,200
+352,Owais Shah,England,1978,Right-hand bat,Right-arm offbreak,Middle-order Batter,2009,2012,Yes,200,200
+353,Ravi Bopara,England,1985,Right-hand bat,Right-arm medium,All-rounder,2009,2015,Yes,200,200
+354,Jerome Taylor,West Indies,1984,Right-hand bat,Right-arm fast,Bowler,2008,2010,Yes,200,200
+355,Fidel Edwards,West Indies,1982,Right-hand bat,Right-arm fast,Bowler,2008,2012,Yes,200,200
+356,Daren Powell,West Indies,1978,Right-hand bat,Right-arm fast-medium,Bowler,2008,2008,Yes,200,200
+357,Dwayne Smith,West Indies,1983,Right-hand bat,Right-arm medium,All-rounder,2008,2017,Yes,200,450
+358,Ramnaresh Sarwan,West Indies,1980,Right-hand bat,Right-arm legbreak,Top-order Batter,2008,2010,Yes,200,200
+359,Shivnarine Chanderpaul,West Indies,1974,Left-hand bat,Right-arm legbreak,Top-order Batter,2008,2008,Yes,200,200
+360,Sanath Jayasuriya,Sri Lanka,1969,Left-hand bat,Left-arm orthodox,All-rounder,2008,2010,Yes,200,475
+361,Chaminda Vaas,Sri Lanka,1974,Left-hand bat,Left-arm fast-medium,Bowler,2008,2010,Yes,200,200
+362,Farveez Maharoof,Sri Lanka,1984,Right-hand bat,Right-arm fast-medium,All-rounder,2008,2012,Yes,200,200
+363,Muttiah Muralitharan,Sri Lanka,1972,Right-hand bat,Right-arm offbreak,Bowler,2008,2014,Yes,200,600
+364,Lasith Malinga,Sri Lanka,1983,Right-hand bat,Right-arm fast,Bowler,2009,2019,Yes,200,950
+365,Nuwan Kulasekara,Sri Lanka,1982,Right-hand bat,Right-arm fast-medium,Bowler,2008,2012,Yes,200,200
+366,Ajantha Mendis,Sri Lanka,1985,Right-hand bat,Right-arm offbreak,Bowler,2008,2014,Yes,200,200
+367,Thisara Perera,Sri Lanka,1989,Left-hand bat,Right-arm medium,All-rounder,2010,2015,Yes,200,200
+368,Sachithra Senanayake,Sri Lanka,1985,Right-hand bat,Right-arm offbreak,Bowler,2013,2015,Yes,200,200
+369,Shaun Marsh,Australia,1983,Left-hand bat,Right-arm medium,Top-order Batter,2008,2017,Yes,200,200
+370,Luke Pomersbach,Australia,1984,Left-hand bat,Right-arm offbreak,Top-order Batter,2008,2012,Yes,200,200
+371,Dominic Thornely,Australia,1978,Right-hand bat,Right-arm medium,All-rounder,2008,2008,Yes,200,200
+372,Brett Lee,Australia,1976,Right-hand bat,Right-arm fast,Bowler,2008,2013,Yes,200,450
+373,Brad Hodge,Australia,1974,Right-hand bat,Right-arm offbreak,Middle-order Batter,2008,2014,Yes,200,425
+374,Michael Hussey,Australia,1975,Left-hand bat,Right-arm medium,Top-order Batter,2008,2015,Yes,200,650
+375,Matthew Hayden,Australia,1971,Left-hand bat,Right-arm medium,Opening Batter,2008,2010,Yes,200,375
+376,Ricky Ponting,Australia,1974,Right-hand bat,Right-arm medium,Top-order Batter,2008,2013,Yes,200,400
+377,Adam Gilchrist,Australia,1971,Left-hand bat,Right-arm offbreak,Wicketkeeper Batter,2008,2013,Yes,200,450
+378,Mark Waugh,Australia,1965,Right-hand bat,Right-arm medium,Top-order Batter,2008,2008,Yes,200,200
+379,Simon Katich,Australia,1975,Left-hand bat,Left-arm chinaman,Top-order Batter,2008,2010,Yes,200,200
+380,George Bailey,Australia,1982,Right-hand bat,Right-arm medium,Top-order Batter,2009,2015,Yes,200,200
+381,Callum Ferguson,Australia,1984,Right-hand bat,Right-arm medium,Top-order Batter,2011,2016,Yes,200,200
+382,Ben Cutting,Australia,1987,Right-hand bat,Right-arm fast-medium,All-rounder,2013,2021,Yes,200,200
+383,Nathan McCullum,New Zealand,1980,Right-hand bat,Right-arm offbreak,All-rounder,2011,2015,Yes,200,200
+384,Scott Styris,New Zealand,1975,Right-hand bat,Right-arm medium,All-rounder,2008,2012,Yes,200,200
+385,Jacob Oram,New Zealand,1978,Left-hand bat,Right-arm fast-medium,All-rounder,2008,2011,Yes,200,200
+386,Kyle Mills,New Zealand,1979,Right-hand bat,Right-arm fast,Bowler,2008,2010,Yes,200,200
+387,Jeetan Patel,New Zealand,1980,Right-hand bat,Right-arm offbreak,Bowler,2009,2014,Yes,200,200
+388,Hamish Bennett,New Zealand,1987,Left-hand bat,Right-arm fast,Bowler,2011,2011,Yes,200,200
+389,Graeme Smith,South Africa,1981,Left-hand bat,Right-arm offbreak,Opening Batter,2008,2011,Yes,200,250
+390,Herschelle Gibbs,South Africa,1974,Right-hand bat,Right-arm medium,Opening Batter,2008,2013,Yes,200,200
+391,Mark Boucher,South Africa,1975,Right-hand bat,Right-arm medium,Wicketkeeper Batter,2008,2011,Yes,200,200
+392,Ashwell Prince,South Africa,1977,Left-hand bat,Right-arm offbreak,Top-order Batter,2008,2010,Yes,200,200
+393,Albie Morkel,South Africa,1981,Left-hand bat,Right-arm medium,All-rounder,2008,2015,Yes,200,650
+394,Johan Botha,South Africa,1982,Right-hand bat,Right-arm offbreak,All-rounder,2009,2013,Yes,200,200
+395,Roelof van der Merwe,South Africa,1984,Right-hand bat,Left-arm orthodox,All-rounder,2009,2015,Yes,200,200
+396,Dale Steyn,South Africa,1983,Right-hand bat,Right-arm fast,Bowler,2008,2020,Yes,200,900
+397,Morne Morkel,South Africa,1984,Left-hand bat,Right-arm fast,Bowler,2008,2019,Yes,200,700
+398,Jacques Kallis,South Africa,1975,Right-hand bat,Right-arm fast-medium,All-rounder,2008,2014,Yes,200,550
+399,Hashim Amla,South Africa,1983,Right-hand bat,Right-arm medium,Opening Batter,2011,2017,Yes,200,200
+400,JP Duminy,South Africa,1984,Left-hand bat,Right-arm offbreak,All-rounder,2009,2019,Yes,200,300
+401,Vernon Philander,South Africa,1985,Right-hand bat,Right-arm fast-medium,All-rounder,2011,2015,Yes,200,200
+402,Lonwabo Tsotsobe,South Africa,1984,Left-hand bat,Left-arm fast,Bowler,2010,2013,Yes,200,200
+403,Rusty Theron,South Africa,1985,Right-hand bat,Right-arm medium,Bowler,2010,2012,Yes,200,200
+404,Marchant de Lange,South Africa,1990,Right-hand bat,Right-arm fast,Bowler,2012,2017,Yes,200,200
+405,Hardus Viljoen,South Africa,1989,Right-hand bat,Right-arm fast,Bowler,2019,2020,Yes,200,200
+406,Beuran Hendricks,South Africa,1990,Left-hand bat,Left-arm fast-medium,Bowler,2019,2022,Yes,200,200
+407,Sisanda Magala,South Africa,1991,Right-hand bat,Right-arm fast,Bowler,2021,2024,Yes,200,200
+408,Rilee Rossouw,South Africa,1989,Left-hand bat,Right-arm offbreak,Top-order Batter,2011,2024,Yes,200,475
+409,Temba Bavuma,South Africa,1990,Right-hand bat,Right-arm medium,Top-order Batter,2021,2022,Yes,200,200
+410,Dewald Brevis,South Africa,2003,Right-hand bat,Right-arm legbreak,Top-order Batter,2022,2025,Yes,200,300
+411,Ryan ten Doeschate,Netherlands,1980,Right-hand bat,Right-arm medium,All-rounder,2011,2015,Yes,200,200
